@@ -10,11 +10,11 @@ My CV: **[English, PDF](https://raoulrondinella.dev/cv/raoul-rondinella-cv-en.pd
 
 Most of them run on my homelab, with a live demo.
 
-<!-- Outfit Generator: "app", not "live demo", while it opens on the login; once there is a one-click demo without
-a password, it goes back to "live demo" (as in the showcase's cv.json, "login" flag). Money Manage has had one since 28/11/2026: /demo. -->
+<!-- One-click demos without a password, as in the showcase's cv.json: Money Manage since 28/11/2026 and Outfit
+Generator since 29/11/2026, both on /demo. -->
 
 - **Outfit Generator**: wardrobe and outfit app, Go backend and Expo / React Native app
-  ([app](https://outfit.raoulrondinella.dev), sign-in required)
+  ([live demo](https://outfit.raoulrondinella.dev/demo), one click, a shared wardrobe put back every night)
 - **Money Manage**: self-hosted personal finance dashboard, Spring Boot and Angular
   ([live demo](https://money.raoulrondinella.dev/demo), one click, made-up data, no sign-up;
   [backend](https://github.com/RR2000/money-manage-backend), [frontend](https://github.com/RR2000/money-manage-app))
